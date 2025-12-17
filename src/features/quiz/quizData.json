@@ -1,0 +1,262 @@
+{
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "Governance & Management",
+      "standards": ["GRI 102", "ESRS GOV-1", "ESRS GOV-2"],
+      "description": "To understand governance structure, roles, and policies related to ESG.",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "What is the ownership structure of the SME?",
+          "options": [
+            { "id": "opt1", "text": "Owner-operated", "isCorrect": false },
+            { "id": "opt2", "text": "Partnership", "isCorrect": false },
+            { "id": "opt3", "text": "Corporation", "isCorrect": false },
+            { "id": "opt4", "text": "Other", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q2",
+          "text": "Does the SME have a formal board of directors or governance structure?",
+          "options": [
+            { "id": "opt5", "text": "Yes, formal board", "isCorrect": true },
+            { "id": "opt6", "text": "Yes, informal structure", "isCorrect": false },
+            { "id": "opt7", "text": "No", "isCorrect": false },
+            { "id": "opt8", "text": "Not sure", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q3",
+          "text": "Who is responsible for overseeing ESG strategy within the SME?",
+          "options": [
+            { "id": "opt9", "text": "CEO", "isCorrect": false },
+            { "id": "opt10", "text": "Sustainability Manager", "isCorrect": true },
+            { "id": "opt11", "text": "Board Committee", "isCorrect": false },
+            { "id": "opt12", "text": "Other", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q4",
+          "text": "Do you have formal policies in place regarding ESG management?",
+          "options": [
+            { "id": "opt13", "text": "Yes, documented policies", "isCorrect": true },
+            { "id": "opt14", "text": "Partially implemented", "isCorrect": false },
+            { "id": "opt15", "text": "No policies", "isCorrect": false },
+            { "id": "opt16", "text": "Planning to implement", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "Environmental Impact",
+      "standards": ["GRI 302", "GRI 303", "GRI 305", "ESRS E-1", "ESRS E-2", "ESRS E-3"],
+      "description": "To understand the SME's environmental footprint, including energy usage, emissions, and waste management.",
+      "questions": [
+        {
+          "id": "q5",
+          "text": "Does the SME monitor energy consumption?",
+          "options": [
+            { "id": "opt17", "text": "Yes, fully tracked", "isCorrect": true },
+            { "id": "opt18", "text": "Partially tracked", "isCorrect": false },
+            { "id": "opt19", "text": "No monitoring", "isCorrect": false },
+            { "id": "opt20", "text": "Not applicable", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q6",
+          "text": "Does the SME track its water usage?",
+          "options": [
+            { "id": "opt21", "text": "Yes, detailed tracking", "isCorrect": true },
+            { "id": "opt22", "text": "Partial tracking", "isCorrect": false },
+            { "id": "opt23", "text": "No tracking", "isCorrect": false },
+            { "id": "opt24", "text": "Not relevant", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q7",
+          "text": "Does the SME measure its greenhouse gas (GHG) emissions?",
+          "options": [
+            { "id": "opt25", "text": "Yes, Scope 1 & 2", "isCorrect": true },
+            { "id": "opt26", "text": "Only Scope 1", "isCorrect": false },
+            { "id": "opt27", "text": "No measurements", "isCorrect": false },
+            { "id": "opt28", "text": "Planning to start", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q8",
+          "text": "Does the SME have a formal waste management or recycling policy?",
+          "options": [
+            { "id": "opt29", "text": "Yes, fully implemented", "isCorrect": true },
+            { "id": "opt30", "text": "Partially implemented", "isCorrect": false },
+            { "id": "opt31", "text": "No policy", "isCorrect": false },
+            { "id": "opt32", "text": "Planning to implement", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "Social Impact & Labor Practices",
+      "standards": ["GRI 401", "GRI 403", "GRI 404", "ESRS S-1", "ESRS S-2", "ESRS S-3"],
+      "description": "To evaluate labor practices, employee health & safety, and community engagement.",
+      "questions": [
+        {
+          "id": "q9",
+          "text": "Does the SME have policies for ensuring fair wages and labor rights?",
+          "options": [
+            { "id": "opt33", "text": "Yes, formal policies", "isCorrect": true },
+            { "id": "opt34", "text": "Partially implemented", "isCorrect": false },
+            { "id": "opt35", "text": "No policies", "isCorrect": false },
+            { "id": "opt36", "text": "Planning to implement", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q10",
+          "text": "How many accidents or work-related injuries occurred in the last fiscal year?",
+          "options": [
+            { "id": "opt37", "text": "None", "isCorrect": true },
+            { "id": "opt38", "text": "1-5 incidents", "isCorrect": false },
+            { "id": "opt39", "text": "6-10 incidents", "isCorrect": false },
+            { "id": "opt40", "text": "More than 10", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q11",
+          "text": "Does the SME conduct employee satisfaction surveys?",
+          "options": [
+            { "id": "opt41", "text": "Yes, regularly", "isCorrect": true },
+            { "id": "opt42", "text": "Occasionally", "isCorrect": false },
+            { "id": "opt43", "text": "No surveys", "isCorrect": false },
+            { "id": "opt44", "text": "Planning to start", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q12",
+          "text": "Does the SME participate in community engagement or charitable activities?",
+          "options": [
+            { "id": "opt45", "text": "Yes, actively", "isCorrect": true },
+            { "id": "opt46", "text": "Occasionally", "isCorrect": false },
+            { "id": "opt47", "text": "No", "isCorrect": false },
+            { "id": "opt48", "text": "Planning to start", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "title": "Economic Performance & Anti-corruption",
+      "standards": ["GRI 201", "GRI 205", "ESRS P-1", "ESRS GOV-2"],
+      "description": "To capture the SME's economic contributions and anti-corruption measures.",
+      "questions": [
+        {
+          "id": "q13",
+          "text": "Does the SME have public-sector funding or grants?",
+          "options": [
+            { "id": "opt49", "text": "Yes, fully disclosed", "isCorrect": true },
+            { "id": "opt50", "text": "Yes, partial", "isCorrect": false },
+            { "id": "opt51", "text": "No", "isCorrect": false },
+            { "id": "opt52", "text": "Not applicable", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q14",
+          "text": "Have there been incidents of corruption or bribery?",
+          "options": [
+            { "id": "opt53", "text": "No incidents", "isCorrect": true },
+            { "id": "opt54", "text": "Minor incidents", "isCorrect": false },
+            { "id": "opt55", "text": "Major incidents", "isCorrect": false },
+            { "id": "opt56", "text": "Unknown", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q15",
+          "text": "What anti-corruption training is provided?",
+          "options": [
+            { "id": "opt57", "text": "Regular mandatory training", "isCorrect": true },
+            { "id": "opt58", "text": "Optional training", "isCorrect": false },
+            { "id": "opt59", "text": "No training", "isCorrect": false },
+            { "id": "opt60", "text": "Planning to implement", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "title": "Stakeholder Engagement & Supply Chain Management",
+      "standards": ["GRI 102", "GRI 204", "ESRS GOV-1", "ESRS S-4"],
+      "description": "To assess how the SME engages stakeholders and manages supply chain risks.",
+      "questions": [
+        {
+          "id": "q16",
+          "text": "Does the SME engage stakeholders on ESG-related issues?",
+          "options": [
+            { "id": "opt61", "text": "Yes, regularly", "isCorrect": true },
+            { "id": "opt62", "text": "Occasionally", "isCorrect": false },
+            { "id": "opt63", "text": "Rarely", "isCorrect": false },
+            { "id": "opt64", "text": "No engagement", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q17",
+          "text": "Does the SME have sustainable procurement policies?",
+          "options": [
+            { "id": "opt65", "text": "Yes, fully implemented", "isCorrect": true },
+            { "id": "opt66", "text": "Partially", "isCorrect": false },
+            { "id": "opt67", "text": "No policies", "isCorrect": false },
+            { "id": "opt68", "text": "Planning to start", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q18",
+          "text": "Does the SME perform supplier audits for ESG compliance?",
+          "options": [
+            { "id": "opt69", "text": "Yes, regularly", "isCorrect": true },
+            { "id": "opt70", "text": "Occasionally", "isCorrect": false },
+            { "id": "opt71", "text": "No audits", "isCorrect": false },
+            { "id": "opt72", "text": "Planning to implement", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "title": "ESG Risk Management",
+      "standards": ["ESRS GOV-4"],
+      "description": "To understand how the SME manages ESG-related risks.",
+      "questions": [
+        {
+          "id": "q19",
+          "text": "Has the SME identified key ESG risks affecting operations?",
+          "options": [
+            { "id": "opt73", "text": "Yes, fully assessed", "isCorrect": true },
+            { "id": "opt74", "text": "Partially assessed", "isCorrect": false },
+            { "id": "opt75", "text": "No assessment", "isCorrect": false },
+            { "id": "opt76", "text": "Planning to assess", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q20",
+          "text": "Does the SME have mitigation strategies for ESG risks?",
+          "options": [
+            { "id": "opt77", "text": "Yes, formal controls", "isCorrect": true },
+            { "id": "opt78", "text": "Informal measures", "isCorrect": false },
+            { "id": "opt79", "text": "No strategies", "isCorrect": false },
+            { "id": "opt80", "text": "Planning to implement", "isCorrect": false }
+          ]
+        },
+        {
+          "id": "q21",
+          "text": "Does the SME regularly assess its ESG risk profile?",
+          "options": [
+            { "id": "opt81", "text": "Yes, frequently", "isCorrect": true },
+            { "id": "opt82", "text": "Occasionally", "isCorrect": false },
+            { "id": "opt83", "text": "Rarely", "isCorrect": false },
+            { "id": "opt84", "text": "Never", "isCorrect": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

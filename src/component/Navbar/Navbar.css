@@ -1,0 +1,93 @@
+/* src/component/Navbar/Navbar.css */
+.navbar {
+
+  color: #ffffff;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  border-bottom: 1px solid black;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #38bdf8;
+  /* light blue */
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+  font-size: 1.125rem;
+
+}
+
+.navbar-links a.active,
+.navbar-links a:hover {
+  color: black;
+}
+
+.navbar-cta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.my-logo {
+  width: 70px;
+}
+
+.user-email {
+  margin-right: 10px;
+}
+
+.logout-btn,
+.cta-button {
+  color: #1e293b;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  background-color: #104F2C;
+  font-family: 'Nunito';
+}
+
+.cta-button:hover {
+  background-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

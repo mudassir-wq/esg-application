@@ -1,0 +1,92 @@
+@import "../../styles/global.css";
+@import url('../../styles/variables.css');
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+.home {
+  font-family: var(--font-family);
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+/* Hero */
+.hero {
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  background-color: #F6F6F6;
+
+}
+
+.hero h1 {
+  font-family: var(--heading-font);
+  font-size: 55px;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+  color: #2c2c2c;
+  line-height: 1.5;
+
+}
+
+.hero p {
+  font-size: 22px;
+  max-width: 800px;
+  margin: 40px auto var(--space-lg);
+  color: #2c2c2c;
+  font-family: var(--font-family);
+
+
+}
+
+.cta-btn {
+  text-decoration: none;
+  color: white;
+  background-color: #104F2C;
+  font-weight: 600;
+  padding: 14px 30px;
+  border-radius: var(--radius);
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  display: inline-block;
+  font-size: 18px;
+  
+}
+
+.cta-btn:hover {
+  background-color: #0a361e;
+  transform: translateY(-2px);
+}
+
+.features {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.features h2 {
+  font-family: var(--secondary-font);
+  font-size: 28px;
+  margin-bottom: var(--space-lg);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: white;
+  box-shadow: var(--shadow);
+  padding: var(--space-lg);
+  border-radius: var(--radius);
+  transition: transform 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+}
+
+.feature-card h3 {
+  color: #104F2C;
+  margin-bottom: var(--space-sm);
+}

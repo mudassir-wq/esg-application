@@ -1,0 +1,101 @@
+/* src/features/auth/AuthForm.css */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  padding: 2rem;
+}
+.error{
+  color: red;
+  font-family: 'Nunito';
+  font-size: 16px;
+}
+
+.auth-form {
+  background-color: #fff;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #333;
+  font-family: 'Nunito';
+  font-size: 1.8rem;
+}
+
+.auth-form input {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+.auth-form input::placeholder {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.95rem;
+  color: #999;
+}
+.auth-form input::placeholder {
+  font-family: 'Nunito', sans-serif;
+}
+
+.auth-form input::-webkit-input-placeholder {
+  font-family: 'Nunito', sans-serif;
+}
+
+.auth-form input::-moz-placeholder {
+  font-family: 'Nunito', sans-serif;
+}
+
+.auth-form input:-ms-input-placeholder {
+  font-family: 'Nunito', sans-serif;
+}
+
+
+.auth-form input:focus {
+  border-color: #104F2C;
+  outline: none;  
+}
+
+
+.auth-form button {
+  background-color: #104F2C;
+  color: #fff;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-form button:hover {
+  background-color: #6a1b9a;
+}
+
+.auth-form p {
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.auth-form a {
+  color: #7b1fa2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-form a:hover {
+  text-decoration: underline;
+}
